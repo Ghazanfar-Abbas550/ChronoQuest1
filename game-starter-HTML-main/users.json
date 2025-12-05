@@ -1,0 +1,22 @@
+[
+  {
+    "playerName": "dino",
+    "playerPasswordHash": "scrypt:32768:8:1$QSHokZzupap687Am$96feb918017da104865f3a6bfac04cbd8c2296b45ac7079239dac5f24534ce5c32d665140974fee535ce49b12c55aadab41b7a9a2fb31dfe59e398e8c32bd8f3",
+    "playerBadges": [],
+    "playerLoseBadges": [],
+    "playerHowManyWins": 0,
+    "playerHowManyLoses": 0,
+    "playerHowManyTimesPlayed": 0,
+    "jetstream_uses": 0
+  },
+  {
+    "playerName": "elephant",
+    "playerPasswordHash": "scrypt:32768:8:1$jwwy3JT9D63wSJKe$0aed7cd9ff27f960b51204952520dcbaa8acc0432899ffa46ac336d78132c0c07147f520405ef1560a893399471e1ff32618c12b45c5214c9f9cced69be7b627",
+    "playerBadges": [],
+    "playerLoseBadges": [],
+    "playerHowManyWins": 0,
+    "playerHowManyLoses": 0,
+    "playerHowManyTimesPlayed": 0,
+    "jetstream_uses": 0
+  }
+]

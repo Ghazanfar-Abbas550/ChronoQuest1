@@ -1,0 +1,13 @@
+[
+  { "name": "Helsinki-Vantaa Airport", "ICAO": "EFHK", "code": "EFHK", "city":"Helsinki", "country": "Finland", "distance": 0, "lat":60.317222, "lon":24.963333 },
+  { "name": "Stuttgart Airport", "ICAO": "EDDS", "code":"EDDS","city":"Stuttgart","country":"Germany","distance":1411, "lat":48.6889, "lon":9.2222 },
+  { "name": "Riga International Airport", "ICAO": "EVRA","code":"EVRA","city":"Riga","country":"Latvia","distance":2015, "lat":56.9236, "lon":23.9711 },
+  { "name": "Stavanger Airport", "ICAO": "ENZV","code":"ENZV","city":"Stavanger","country":"Norway","distance":757, "lat":58.876, "lon":5.637 },
+  { "name": "Amsterdam Airport Schiphol", "ICAO": "EHAM","code":"EHAM","city":"Amsterdam","country":"Netherlands","distance":735, "lat":52.3105, "lon":4.7683 },
+  { "name": "Brussels Airport", "ICAO": "EBBR","code":"EBBR","city":"Brussels","country":"Belgium","distance":843, "lat":50.9014, "lon":4.4844 },
+  { "name": "Pescara Airport", "ICAO": "LIPE","code":"LIPE","city":"Pescara","country":"Italy","distance":1474, "lat":42.431, "lon":14.187 },
+  { "name": "Naples Airport", "ICAO": "LIRN","code":"LIRN","city":"Naples","country":"Italy","distance":1901, "lat":40.886, "lon":14.290 },
+  { "name": "Oslo Airport", "ICAO": "ENGM","code":"ENGM","city":"Oslo","country":"Norway","distance":876, "lat":60.1939, "lon":11.1004 },
+  { "name": "Trondheim Airport", "ICAO": "ENTC","code":"ENTC","city":"Trondheim","country":"Norway","distance":1695, "lat":63.457, "lon":10.923 },
+  { "name": "Porto Airport", "ICAO": "LPFR","code":"LPFR","city":"Porto","country":"Portugal","distance":2133, "lat":41.242, "lon":-8.678 }
+]
